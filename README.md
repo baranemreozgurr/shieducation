@@ -1,6 +1,6 @@
 # shieducation
 
-Hedef Akademi için geliştirilmiş mobil eğitim portalı.
+Eğitim kurumları için geliştirilmiş mobil eğitim portalı.
 
 Öğrenci, öğretmen ve yönetici rollerini destekler.
 
